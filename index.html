@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gabby's Smart Investments — independent Bitcoin and digital asset education and information.">
+<title>Gabby's Smart Investments</title>
+<style>
+:root{--bg:#080808;--panel:#111111;--panel2:#171717;--gold:#d6af55;--gold2:#f0d58c;--muted:#aaa;--white:#f7f5ef;--line:#302719}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(8,8,8,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:.08em;color:var(--gold);font-size:17px}.brand small{display:block;color:#eee;font-size:9px;letter-spacing:.22em;font-weight:600}
+nav{display:flex;gap:24px;font-size:13px;color:#ddd}nav a:hover,.textlink:hover{color:var(--gold)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--gold);padding:8px 12px;border-radius:8px}
+.hero{padding:100px 0 80px;background:radial-gradient(ellipse at 80% 30%,rgba(214,175,85,.13),transparent 38%),linear-gradient(135deg,#080808,#10100e 60%,#080808);border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-.045em;max-width:800px;margin:20px 0}
+h1 span,.gold{color:var(--gold)}.lead{max-width:650px;color:#c3c0b8;font-size:17px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{padding:13px 20px;border-radius:5px;font-weight:700;font-size:13px;display:inline-block}
+.primary{background:var(--gold);color:#15110a}.secondary{border:1px solid #766039;color:var(--gold)}
+.hero-note{margin-top:44px;color:#89857c;font-size:11px;letter-spacing:.04em}
+section{padding:78px 0;border-bottom:1px solid #211d16}.section-head{max-width:700px;margin-bottom:30px}h2{font-size:clamp(29px,4vw,42px);line-height:1.15;margin:10px 0 14px;letter-spacing:-.03em}p{color:#bcb8ae}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:10px;padding:24px}.card .num{color:var(--gold);font-size:12px;letter-spacing:.15em}.card h3{margin:12px 0 8px;font-size:19px}.card p{font-size:14px;margin-bottom:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.quote{border-left:2px solid var(--gold);padding:10px 0 10px 22px;color:#e6d6b3;font-size:20px}
+.notice{background:#15120b;border:1px solid #6d5426;border-radius:10px;padding:24px}.notice h3{color:var(--gold);margin-top:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{padding:20px 0;border-top:1px solid var(--gold)}.step strong{color:var(--gold);font-size:12px;letter-spacing:.12em}
+.contact{display:flex;justify-content:space-between;gap:30px;align-items:center}.contactbox{background:#12110e;border:1px solid var(--line);padding:22px;border-radius:9px;min-width:260px}
+footer{padding:30px 0 44px;color:#89857c;font-size:12px}.footerrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.disclaimer{max-width:850px;margin-top:18px}
+@media(max-width:760px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#0d0d0d;padding:18px 4%;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.hero{padding:76px 0 60px}.grid,.steps{grid-template-columns:1fr}.about,.contact{grid-template-columns:1fr;display:grid}.contactbox{min-width:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">GABBY'S <small>SMART INVESTMENTS</small></a>
+  <button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">MENU</button>
+  <nav><a href="#home">Home</a><a href="#about">About</a><a href="#learn">Bitcoin education</a><a href="#approach">Our approach</a><a href="#risk">Risk disclosure</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <div class="eyebrow">Bitcoin &amp; digital asset education</div>
+  <h1>A smarter perspective on <span>digital finance.</span></h1>
+  <p class="lead">Explore Bitcoin, understand how digital assets work, and build the knowledge to make informed financial decisions.</p>
+  <div class="actions"><a class="btn primary" href="#learn">Explore Bitcoin education</a><a class="btn secondary" href="#about">Discover our approach</a></div>
+  <div class="hero-note">LEARN WITH CLARITY &nbsp; • &nbsp; RESEARCH WITH CARE &nbsp; • &nbsp; DECIDE RESPONSIBLY</div>
+</div></section>
+<section id="about"><div class="wrap about">
+  <div><div class="eyebrow">About us</div><h2>Knowledge before every <span class="gold">decision.</span></h2>
+  <p>Gabby's Smart Investments is presented as an educational resource focused on Bitcoin and digital assets. Our aim is to make complex topics easier to understand and encourage careful, independent research.</p>
+  <p>This website does not currently offer investment management, custody, brokerage, or a facility to receive customer funds.</p></div>
+  <div class="quote">“The first step toward a sound financial decision is understanding what you are considering.”</div>
+</div></section>
+<section id="learn"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Learn the fundamentals</div><h2>Bitcoin, explained <span class="gold">clearly.</span></h2><p>Start with the basics. These topics are educational and are not recommendations to buy or sell any asset.</p></div>
+  <div class="grid">
+    <article class="card"><div class="num">01 / BASICS</div><h3>What is Bitcoin?</h3><p>Learn about Bitcoin as a decentralized digital asset and the broad ideas behind its network.</p></article>
+    <article class="card"><div class="num">02 / TECHNOLOGY</div><h3>How blockchain works</h3><p>Understand public ledgers, transactions, confirmations, and why network security matters.</p></article>
+    <article class="card"><div class="num">03 / SAFETY</div><h3>Wallets &amp; security</h3><p>Explore private keys, recovery phrases, wallet types, and common ways people lose access to funds.</p></article>
+  </div>
+</div></section>
+<section id="approach"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Our approach</div><h2>Research. Understand. <span class="gold">Choose carefully.</span></h2><p>Digital assets can be complex and volatile. A careful learning process can help people recognize risks before making decisions.</p></div>
+  <div class="steps">
+    <div class="step"><strong>STEP 01</strong><h3>Learn the asset</h3><p>Understand the technology, purpose, and limitations of what you are researching.</p></div>
+    <div class="step"><strong>STEP 02</strong><h3>Assess the risks</h3><p>Consider volatility, scams, custody, fees, liquidity, and the possibility of losing money.</p></div>
+    <div class="step"><strong>STEP 03</strong><h3>Make your own decision</h3><p>Use independent research and, where appropriate, advice from a qualified professional.</p></div>
+  </div>
+</div></section>
+<section id="risk"><div class="wrap">
+  <div class="notice"><h3>Important risk disclosure</h3>
+    <p>Bitcoin and other crypto-assets are highly volatile and may not be suitable for everyone. You could lose some or all of the money you put at risk. Past performance does not predict future results. No returns are guaranteed.</p>
+    <p>Gabby's Smart Investments, through this informational website, does not promise profits, provide personalized financial advice, or request deposits. Verify the authorization and identity of any person or business before dealing with them. Never share your password, private keys, or wallet recovery phrase.</p>
+    <p>Nothing on this website is an offer, solicitation, or recommendation to buy or sell an investment. Seek independent professional advice where needed.</p>
+  </div>
+</div></section>
+<section id="contact"><div class="wrap contact">
+  <div><div class="eyebrow">Get in touch</div><h2>Questions about <span class="gold">Bitcoin?</span></h2><p>Contact details will be added once an official business email or support channel is ready.</p></div>
+  <div class="contactbox"><div class="gold">GABBY'S SMART INVESTMENTS</div><p style="font-size:13px">Business email: <em>To be added</em><br>Location: <em>To be confirmed</em></p></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="footerrow"><strong class="gold">GABBY'S SMART INVESTMENTS</strong><span>© 2026 · Educational website</span></div>
+<p class="disclaimer">This is a draft informational website, not a licensed investment service. Replace placeholder business details and obtain appropriate legal and regulatory review before offering any regulated financial or investment services.</p></div></footer>
+</body></html>
